@@ -11,5 +11,7 @@
 ### 20% getting things to reproduce, and efficiently
 ### 20% try to build on existing solutions, and delivered
 ### 20% complaining about the above!
-## CADRE's solutions: containers (reproduce), containers (scalable), containers (sharing/searchable)!
-### 
+## CADRE's solutions: containers, containers, containers (sharing/searchable)!
+### Reproducible containers: Docker images , versioned data 
+### Scalable containers: container orchestration system, move code to data (git vs Pachyderm)
+### sharable containers: container registry, pipeline/workflow, data lineage 
