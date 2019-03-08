@@ -12,6 +12,6 @@
 ### 20% try to build on existing solutions, and delivered
 ### 20% complaining about the above!
 ## CADRE's solutions: containers, containers, containers!
-### Reproducible containers: Docker images , versioned data packages
-### Scalable containers: container orchestration system, centralized data & code2data (git vs Pachyderm)
-### sharable containers: tag based container registry, pipeline/workflow, data lineage 
+### Reproducible containers: Docker images, versioned data repos (git vs Pachyderm)
+### Scalable containers: container orchestration system (kubenetes), centralized data
+### sharable containers: Container tags(git?), pipeline/workflow (kubeflow), data lineage (Pachyderm)
