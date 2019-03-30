@@ -12,10 +12,53 @@ The workshop will provide an introduction to and rationale for CADRE, including 
 
 The workshop will be CADRE’s formal international debut and we are eager to connect with ISSI attendees, many of whom we hope will be primary beneficiaries of this research platform. Through the workshop, we hope to demonstrate the value of such a sharing platform, to attract a broader engagement of the target users (e.g., SofS researchers, librarians, library science researchers) and to collect feedback on our free service tier, which will be made open to the international community for the first time at ISSI. Please refer to the companion tutorial proposal. 
 
-2 The tutorial
+###Preliminary program 
+
+10am - 10:10: [Mabry] Welcome and introduction to the team: Preview of workshop’s program.
+
+10:10 - 10:25 [Wittenberg] The Promise of CADRE: A brief introduction of the CADRE project, need for collaborative research platforms
+
+10:25 - 10:35: [Mabry] Need for a community of researchers, description of the selection process and how presenting researchers and development team worked together. 
+
+10:35 - 10:40: [Yan] Showcase of selected research projects Using CADRE, Introduce contributed projects teams.
+
+10:40 - 11:00: [Fortunato] How CADRE Can Accelerate Science of Science Research. Vision of merged datasets and clean data.
+
+11:00 - 11:15: [TBD] Presentation 1. 
+
+11:15 - 11:30: [TBD] Presentation 2. 
+
+11:30 - 11:40: [TBD] Contributed posters lightning talks (2).
+
+11:40 - 11:50: [Pentchev] Refer to the tutorial, register for a CADRE test account and how to give feedback and receive project updates.
+
+11:50 - 12:00: [Mabry] Closing summary, comments on work presented and how it fits in the big picture; briefly outline opportunities. 
+
+## The tutorial
 At ISSI, we aim to reach out to the international Scientometrics and Informetrics research community. We plan to host an academic workshop in conjunction with a hands-on tutorial. The tutorial will focus on hands-on experience for the general audience at ISSI. Based on CADRE’s free tier and the MAG dataset, it will be fully committed to the "GOTO" principle, which stands for Good, Open, Transparent and Objective, in terms of data, resources and materials. 
 
 To address all levels of user proficiency, we will offer two different approaches. A. an intuitive, graphical user interface and B. assisted programming. All attendees will be encouraged to walk through examples using both interfaces. Instructions will be given orally and in writing. The tutorial attendees will have access to step by step instructions as well as individual discussions. They will also have an opportunity to voice their needs and help us better design CADRE through feedback questionnaire. The proposed tutorial is designed to stand alone and also to serve as a perfect complement to our companion workshop on CADRE. Ideally, attendees will register for both the workshop and tutorial to maximize their benefit. 
 
 Several months in advance of the tutorial, we will issue a call for SofS researchers to work directly with our development team and to test out the utility of an early version of the CADRE platform for their own use cases. Research projects with great promise of benefitting from CADRE and potential for being of broad interest to the research community, and most importantly, demonstrated commitments to the "GOTO" principle will be selected from the pool of applicants. Moreover, our partner Microsoft Research will provide travel scholarships to the ISSI meeting for these teams, who will showcase their work at the proposed tutorial.
 For the first time, we will launch CADRE’s free tier service to the international community at ISSI. The system will remain open during the remainder of the ISSI conference, and our scientific and technical team will provide immediate support. The individual discussion section of the tutorial will also serve as the “incubator” for new research ideas on CADRE. Identified ideas and teams will be followed beyond the ISSI conference. 
+
+### Preliminary program 
+1:30pm - 1:35: [Yan] Rationale for CADRE and introduction of the tutorial team. 
+
+1:35 - 1:45: [Pentchev] Overview of the CADRE design and functionality. 
+
+1:45 - 2:00: [Pentchev] Walk through registration and set up profile: User registration and research commons. 
+
+2:00 - 2:15: [Pentchev] Query example 1: simple query (step by step using drop down menus). 
+
+2:15 - 2:30: [Pentchev] Query example 2: simple query (step by step using sample code), with illustrated use of the Research Commons. 
+
+2:30 - 2:35: [Yan] Introduce contributed projects on MAG data.
+
+2:35 - 2:45: [TBD] Contributed posters lightning talks (2) to demonstrate how more sophisticated pipelines can be used in conjunction with MAG data for research problems (2 posters). 
+
+2:45 - 3:05: [TBD] Contributed demos with MAG data on CADRE. It will use the Research commons to reproduce and demonstrate a particular use case that the audience can follow along.
+
+3:05 - 3:15: [TBD] Free exploration - sophisticated users can explore CADRE features with their own programming, others can explore their own queries with drop down menus, or individual discussions with the team or the guest contributors.
+
+3:15 - 3:30: [Yan] Regather and brief discussion from the tutorial. Mention KDD call for participation as featured project in the workshop, ideas for the data challenge. Follow CADRE on Twitter and Facebook.
