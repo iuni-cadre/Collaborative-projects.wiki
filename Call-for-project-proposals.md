@@ -6,7 +6,7 @@ As proposed, CADRE aims to provide sustainable, affordable, and standardized dat
 
 As an early access collaborator, you will
 1. Gain access to the latest bibliometric data sets, including Web of Science and Microsoft Academic Graph
-2. We will provide free cloud computing resources as we develop and test the CADRE platform. 
+2. We will provide free cloud computing resources as we develop and test the CADRE platform 
 3. We will also provide travel scholarships to successful teams to present their work in primer scientometrics and data mining conferences! 6 scholarships are now available for [ISSI 2019](https://www.issi2019.org/) this year! 
 
 You can check out our [event proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
