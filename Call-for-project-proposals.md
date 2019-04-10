@@ -1,6 +1,6 @@
 Dear users of bibliometric data,
 
-_**CADRE**_, or Collaborative Archive & Data Research Environment, is ready to serve a limited set of researchers for exclusive early access. Join us and use state-of-the-art big bibliometric data and cloud computing environment for your next research project! 
+_**CADRE**_, or Collaborative Archive & Data Research Environment, is ready to provide exclusive early access to a limited set of researchers. Join us and use state-of-the-art big bibliometric data and cloud computing environment for your next research project! 
 
 As proposed, CADRE aims to provide sustainable, affordable, and standardized data and analytic services for open and licensed big bibliometric data. The initial datasets will include Web of Science, Microsoft Academic Graph and USPTO Patent Assignment Dataset. To better understand the needs of our customer, including but not limited to Scientometrics/Science of Science researchers, librarians and other research technical service providers, we would like to take the opportunity announce our early access collaborators program.
 
