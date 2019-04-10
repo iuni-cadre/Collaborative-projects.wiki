@@ -9,6 +9,6 @@ As an early access collaborator, you will
 2. We will provide free cloud computing resources as we update and test different components of the CADRE platform.
 3. We will also provide travel scholarships to successful teams to present their work in primer scientometrics and data mining conferences! 6 scholarships are now available for [ISSI 2019](https://www.issi2019.org/) this year! 
 
-You can check out our [event proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
 
-To participant, you will need to submit a 1-2 page project proposal by May 31th, 2019. We will announce our first round of collaborators on June 14th.
+To participant, you will need to submit a 1 page project proposal at [insert website link] by May 31th, 2019. We will announce our first round of collaborators on June 14th.
