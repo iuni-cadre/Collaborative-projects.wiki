@@ -12,7 +12,7 @@ As an early access collaborator, you will
 
 To participant, you will need to submit a 1 page project proposal at [early access collaborator application form (first round)](https://github.com/iuni-cadre/Collaborative-projects/wiki/Early-access-collaborator-application-form) by May 31th, 2019. We will announce our first round of collaborators on June 14th. If you have any question, please contact us at cadre@iu.edu. 
 
-You can find out more about CADRE and related data sets at our website [insert website link]. For illustrative examples, you can also check out our current on-going collaborative project [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories. We also have an open [call for user stories](http://iuni.iu.edu/resources/cadre/user-stories). Please feels free to pass along both calls to your colleagues and students.
+You can find out more about CADRE and related data sets at our website [insert website link]. For illustrative examples, you can also check out our current on-going [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories. We also have an open [call for user stories](http://iuni.iu.edu/resources/cadre/user-stories). Please feels free to pass along both calls to your colleagues and students.
 
 
 
