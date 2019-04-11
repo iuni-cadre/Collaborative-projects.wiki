@@ -14,7 +14,9 @@ You can check out our ISSI proposals here.
 
 To participant, you will need to submit a 1 page project proposal at [Call for project proposals (first round)](https://github.com/iuni-cadre/Collaborative-projects/wiki/Early-access-collaborator-application-form) by May 31th, 2019. We will announce our first round of collaborators on June 14th.
 
-You can find out more about CADRE and related data sets at our website [insert website link]. For illustrative examples, you can also check out our current on-going collaborative project collaborative project issues at our public GitHub repositories. We also have an open call for user stories. Please feels free to pass along both calls to your colleagues and students.
+You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+
+You can find out more about CADRE and related data sets at our website [insert website link]. For illustrative examples, you can also check out our current on-going collaborative project [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories. We also have an open [call for user stories](http://iuni.iu.edu/resources/cadre/user-stories). Please feels free to pass along both calls to your colleagues and students.
 
 
 
