@@ -8,7 +8,7 @@ As an early access collaborator, you will
 
 1. Gain access to the latest bibliometric data sets, including Web of Science and Microsoft Academic Graph.
 1. We will provide free cloud computing resources as we update and test different components of the CADRE platform.
-1. We will also provide travel scholarships to successful teams to present their work in primer scientometrics and data mining conferences! 6 scholarships are now available for [ISSI 2019](https://www.issi2019.org/) this year! You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+1. We will also provide travel scholarships for successful teams to present their work in primer scientometrics and data mining conferences! 6 scholarships are now available for [ISSI 2019](https://www.issi2019.org/) this year! You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
 
 To participant, you will need to submit a 1 page project proposal at [early access collaborator application form (first round)](https://github.com/iuni-cadre/Collaborative-projects/wiki/Early-access-collaborator-application-form) by May 31th, 2019. We will announce our first round of collaborators on June 14th. If you have any question, please to contact us at cadre@iu.edu. 
 
