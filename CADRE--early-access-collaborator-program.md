@@ -12,7 +12,7 @@ As an early access collaborator, you will
 
 You can check out our ISSI proposals here.
 
-To participant, you will need to submit a 1 page project proposal at [early access collaborator application form (first round)](https://github.com/iuni-cadre/Collaborative-projects/wiki/Early-access-collaborator-application-form) by May 31th, 2019. We will announce our first round of collaborators on June 14th.
+To participant, you will need to submit a 1 page project proposal at [early access collaborator application form (first round)](https://github.com/iuni-cadre/Collaborative-projects/wiki/Early-access-collaborator-application-form) by May 31th, 2019. We will announce our first round of collaborators on June 14th. If you have any questions, please to contact us at cadre@iu.edu.
 
 You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
 
