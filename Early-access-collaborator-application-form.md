@@ -7,9 +7,12 @@
 2. CADRE also provide technical support for accessing [Microsoft Academic Graph](https://www.microsoft.com/en-us/research/project/microsoft-academic-graph/) and its associated patent data. The MAG data has a [ODC Attribution License](https://opendatacommons.org/licenses/by/1.0/) and as such can be used freely as long as the appropriate citation is included. To qualify as a CADRE early access collaborator, however, a commitment to the ["GOTO" principle](https://www.microsoft.com/en-us/research/project/academic/articles/goto-ranking-made-affordable-with-mag/) is required, which stands for Good and Open data with Transparent and Objective process and methodologies. We will opensource and publish all MAG related project materials with our collaborators.
 
 ## Computing resources requested
-
-You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+1. For better testing purposes, we encourage the applicant to use CADRE's cloud based offerings. This include a GUI query service and Jupyter notebook environments on AWS. The notebooks can support languages like Python, R, Spark and Tensor-flow and the applicant should let us know if special resources like GPU is required. 
+2. CADRE also offers a HPC environment housed at Indiana University Carbonate cluster. It supports SQL data base, R, SAS, Stata, SPSS, MatLab, Python and other software upon user's request.
+3. If you prefer to use your own computing environment, please describe your planned data pipeline. The CADRE team will work with you to ensure data delivery. 
 
 You can find out more about CADRE and related data sets at our website [insert website link]. For illustrative examples, you can also check out our current on-going collaborative project [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories. 
 
- 
+You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+
+
