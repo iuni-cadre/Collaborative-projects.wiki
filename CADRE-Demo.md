@@ -23,7 +23,6 @@ Agenda:
             -Run notebook to produce basic visualization  
 
 [20 mins:]: An interactive reproducibility example with Binder. Illustrate a fully featured notebook environment. (Xiaoran Yan)
-
             -Open notebook and discuss file path to query results  
             -Run notebook to produce basic visualization  
             -Run git command to sync with public repositories
