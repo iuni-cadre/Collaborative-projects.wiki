@@ -22,7 +22,7 @@ Agenda:
             -Open notebook and discuss file path to query results  
             -Run notebook to produce basic visualization  
 
-[20 mins:]: An interactive reproducibility example with Binder. Illustrate a fully featured notebook environment, and how it can be used for not only data exploration, but also for reproducible delivery(Xiaoran Yan)
+[20 mins:]: An interactive reproducibility example with Binder. Illustrate a fully featured notebook environment, and how it can be used for not only data exploration, but also for reproducible delivery(Xiaoran Yan)  
             -Run notebook to produce basic visualization  
             -Run git command to sync with public repositories  
             -Run workflow command from terminal, and regenerate the output files and DAG  
@@ -30,7 +30,7 @@ Agenda:
             -Illustrate how to run server-less queries using u-sql  
             -Possibilities of running local kernels in our notebook environments
 
-[10 mins]: Announce CADRE's plan of the ISSI events and open call for participation. Illustrate with example proposals (Xiaoran Yan)
+[10 mins]: Announce CADRE's early access collaborator program and open call for ISSI participation. Illustrate some on-going collaborative projects. (Xiaoran Yan)
 
 [Open disscussions]
 
