@@ -1,8 +1,6 @@
-# The CADRE vision  
-# Core data sets
-# Research infrastructure
+# The vision for CADRE RAC   
 ## My personal story: the Z-Laplaican
-### My new resolution: deliverable and reproducible! 
+### My new resolution: deliverable and reproducible!
 ### Choices: Gephi-plugin, Netbeans
 ### Dreams: visualizations -> debugging -> profiling
 ### Nightmares: efficiencies -> dependencies -> build tools (ant vs maven) -> Gephi 0.9 migration
@@ -12,6 +10,6 @@
 ### 20% try to build on existing solutions, and delivered
 ### 20% complaining about the above!
 ## CADRE's solutions: containers, containers, containers!
-### Reproducible containers: Docker images, versioned data (git vs Pachyderm)
-### Scalable containers: container orchestration system (kubenetes), centralized data repos
-### Sharable containers: pipeline/workflow (kubeflow), docker and data lineage (Pachyderm)
+### Reproducible containers: code packages, versioned data (git for quires)
+### Scalable containers: container orchestration system (local and cloud), centralized data repos
+### Sharable containers: notebook images (Binder), workflow and lineage of code-data packages
