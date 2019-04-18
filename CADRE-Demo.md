@@ -4,8 +4,8 @@ Agenda:
 
 [5 mins]: Intro to the CADRE tech team and overall design (Valentin Pentchev)
 
-[20 mins]: Demo of the postgres sql server and announce new policies for WoS/MAG access (Matthew Hutchinson)
-           -Intro to New Server
+[20 mins]: Demo of the postgres sql server and announce new policies for WoS/MAG access (Matthew Hutchinson) \n
+           -Intro to New Server \n
            -Intro to WoS database
            -Intro to MAG database
            -Connecting to new enclave
