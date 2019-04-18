@@ -23,6 +23,7 @@ Agenda:
             -Run notebook to produce basic visualization  
 
 [20 mins:]: An interactive reproducibility example with Binder. Illustrate a fully featured notebook environment.
+
             * Run git command to sync with public repositories
             * Run workflow command from terminal, and regenerate the output files and DAG
             * Demonstrate the Jupyterlab interface with Python API to Azure storage
