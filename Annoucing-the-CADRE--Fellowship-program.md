@@ -15,7 +15,7 @@ Six full scholarships are now available for [ISSI 2019](https://www.issi2019.org
 ***
 ### Application process:
 
-Applicants will need to submit a 1 page project proposal at [early access collaborator application form (first round)](https://github.com/iuni-cadre/Collaborative-projects/wiki/Early-access-collaborator-application-form) by May 31th, 2019.  In the proposal, please specify your research plan and data/computation needs. We will announce our first round of collaborators on June 14th. The choice will be based on merit as well as potential value to the development of CADRE platform.
+Applicants will need to submit a 1 page project proposal at [CADRE Fellow application form (first round)](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE-Fellow-application-form) by May 31th, 2019.  In the proposal, please specify your research plan and data/computation needs. We will announce our first round of collaborators on June 14th. The choice will be based on merit as well as potential value to the development of CADRE platform.
 
 You can find out more about CADRE and related data sets at our [website](http://iuni.iu.edu/resources/cadre). For illustrative examples, you can also check out our current on-going [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories. We also have an open [call for user stories](http://iuni.iu.edu/resources/cadre/user-stories). Please feels free to pass along both calls to your colleagues and friends.
 
