@@ -27,6 +27,7 @@ Agenda:
             -Run workflow command from terminal, and regenerate the output files and DAG  
             -Demonstrate the Jupyterlab interface with Python API to Azure storage  
             -Illustrate how to run server-less queries using u-sql  
+            -Demonstrate Rstudio environment for data analysis   
             -Possibilities of running local kernels in our notebook environments
 
 [10 mins]: Announce CADRE's early access collaborator program and open call for ISSI participation. Illustrate some on-going collaborative projects. (Xiaoran Yan)
