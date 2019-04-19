@@ -8,7 +8,7 @@ As a _**CADRE Fellow**_, you will
 1. Receive data and technical support for your project, including training webinars on CADRE tools and data sets
 1. Join the CADRE community with other fellows, and share your ideas and feedbacks with the CADRE team on Slack channels and GitHub repositories 
 1. Have early access to free cloud computing resources as we update and test different components of the CADRE platform
-1. Receive travel scholarships to present their work at primer venues
+1. Receive travel scholarships to present your work at primer venues
 
 Six full scholarships are now available for [ISSI 2019](https://www.issi2019.org/) this year! You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
 
