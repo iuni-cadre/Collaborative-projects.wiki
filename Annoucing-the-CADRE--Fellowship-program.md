@@ -10,7 +10,7 @@ As a _**CADRE Fellow**_, you will
 1. Have early access to free cloud computing resources as we update and test different components of the CADRE platform
 1. Receive travel scholarships to present their work at primer venues. 
 
-6 full scholarships are now available for [ISSI 2019](https://www.issi2019.org/) this year! You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+Six full scholarships are now available for [ISSI 2019](https://www.issi2019.org/) this year! You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
 
 ***
 ### Application process:
