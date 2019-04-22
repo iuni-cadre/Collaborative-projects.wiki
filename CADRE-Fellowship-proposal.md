@@ -2,7 +2,7 @@
 ## Project team and affiliations
 If you plan to use WoS data, please verify your university affiliations by providing official working email addresses.
 ## Project abstract
-1. We will select 6 teams from the application pool on June 14th.
+1. We will select 6 teams from the application pool on June 14th (first round), but the call will remain open and new fellows will be selected if new openings are available.
 2. The choice will be based on merit as well as its potential value to the development of CADRE platform. Considerations include community services such as doing data quality analysis and data cleaning, feasibility under current development status of CADRE, and serving as test cases of different CADRE components. 
 ## Data set requested
 1. To access Web of Science [link to the new WoS page], you will need to be affiliated with one of [the 14 member institutions of BTAA](http://www.btaa.org/about/member-universities). The WoS data set is a proprietary data set own by Clarivate Analytics and there is a set of access polices the users have to follow.
