@@ -9,12 +9,13 @@ If you plan to use WoS data, please verify your university affiliations by provi
 
 2. CADRE also provide technical support for accessing [Microsoft Academic Graph](https://www.microsoft.com/en-us/research/project/microsoft-academic-graph/) and its associated patent data. The MAG data has a [ODC Attribution License](https://opendatacommons.org/licenses/by/1.0/) and as such can be used freely as long as the appropriate citation is included. To qualify as a CADRE Fellow, however, a commitment to the ["GOTO" principle](https://www.microsoft.com/en-us/research/project/academic/articles/goto-ranking-made-affordable-with-mag/) is required, which stands for Good and Open data with Transparent and Objective process and methodologies. We will open-source and publish all MAG related project materials with our collaborators.
 
-3. The CADRE team is planning for training seminars that can help fellows and other interested users to learn about our data sets/tools. Topics include but not limited to data set schema and version, SQL query and tools, data analytical language (spark, R, etc.), Please indicate your interests.  
-
 ## Computing resources requested
 1. For better testing purposes, we encourage the applicant to use CADRE's cloud based offerings. This include a GUI query service and Jupyter notebook environments on AWS. The notebooks can support languages like Python, R, Spark and Tensor-flow and the applicant should let us know if special resources like GPU are required. 
 2. CADRE also offers a HPC environment housed at Indiana University Carbonate cluster. It supports SQL database, R, SAS, Stata, SPSS, MatLab, Python and other software upon user's request.
 3. If you prefer to use your own computing environment, please describe your planned data pipeline. The CADRE team will work with you to ensure data delivery. 
+
+### Training interests
+The CADRE team is planning for training seminars that can help fellows and other interested users to learn about our data sets/tools. Topics include but not limited to data set schema and version, SQL query and tools, data analytical language (spark, R, etc.), Please indicate your interests.  
 
 You can find out more about CADRE and related data sets at our [website](http://iuni.iu.edu/resources/cadre). For illustrative examples, you can also check out our current on-going [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories.
 
