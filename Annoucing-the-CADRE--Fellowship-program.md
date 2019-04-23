@@ -6,7 +6,7 @@ As a _**CADRE Fellow**_, you will
 
 1. Gain access to the latest bibliometric data sets, including Web of Science and Microsoft Academic Graph
 1. Receive data and technical support for your project, including training webinars on CADRE tools and data sets
-1. Join the CADRE community with other fellows, and share your ideas and feedbacks with the CADRE team on Slack channels and GitHub repositories 
+1. Join the CADRE community with other fellows, and share your ideas and feedback with the CADRE team on Slack channels and in GitHub repositories 
 1. Have early access to free cloud computing resources as we update and test different components of the CADRE platform
 1. Receive travel scholarships to present your work at primer venues
 
