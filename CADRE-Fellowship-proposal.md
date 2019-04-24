@@ -19,6 +19,6 @@ The CADRE team is planning for training webinars that can help fellows and other
 
 You can find out more about CADRE and related data sets at our [website](http://iuni.iu.edu/resources/cadre). For illustrative examples, you can also check out our current on-going [collaborative project issues](https://github.com/iuni-cadre/Collaborative-projects/issues) at our public GitHub repositories.
 
-You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE:-A-Platform-for-Enabling-Research-via-Shared-Data,-Resources,-and-Community) here.
+You can check out our [ISSI proposals](https://github.com/iuni-cadre/Collaborative-projects/wiki/CADRE-ISSI-2019-workshop-and-tutorial) here.
 
 
